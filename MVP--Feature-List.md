@@ -19,3 +19,23 @@ Mandarin(working title) Music is an Apple Music clone where users can become mem
      * At the top most of the page there will be a music player that persists onto 
        every page
 
+# 3. Artists/Albums/Songs
+     * A logged in user will be able click on an artist's name and be directed to the 
+       artist's page where the user will see an artist's image, recent release, and 
+       their most popular tracks and albums.
+     * When a logged in user clicks on an album they will be directed to the album page 
+       which will contain album artwork, and all the songs in the album listed below.
+     * When a logged in user clicks on a song they will be directed to either the album 
+       the song is located in with the song highlighted or to the single if its a 
+       single.
+     * For each of these section the user should be able to click on a song or an album 
+       to play the music either the single or the first song in the album respectfully.
+
+# 4. Search
+    * In the sidebar at the top there will be a search bar where users be able to 
+      search for songs, albums, artists. 
+
+# 5. Media Player
+    * A user will be able to play a song which will then populate the music player at 
+      the top of the screen with buttons to play, pause, go back, or skip. (Go back and 
+      skip will be bonus features implemented after the initial 7 day coding session.)
