@@ -27,6 +27,10 @@
 | albumId         | integer         | foreign key, not null, unique      |
 | length          | time       | not null       |
 
+        * artistId references Artists table
+        * albumId references Albums table
+ 
+
 # Albums Table
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
@@ -36,6 +40,8 @@
 | albumName       | varchar         | not null  |
 | releaseDate     | time       | not null       |
 
+        * artistId references Artists table
+
 
 # Playlists Table
 | __Column Name__ | __Data Type__ | __Details__ |
@@ -44,9 +50,14 @@
 | name            | varchar       | not null      |
 | userId          | integer       | foreign key, not null       |
 
+        * userId references Users table
+
 # PlaylistSongs Table
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key |
 | playlistId      | integer       | foreign key, not null      |
 | songId          | integer       | foreign key, not null       |
+
+        * playlistId references Playlists table
+        * songId references Songs table
