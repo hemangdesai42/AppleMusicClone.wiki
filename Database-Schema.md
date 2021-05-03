@@ -6,7 +6,6 @@
 | username        | varchar       | not null, unique       |
 | email           | email         | not null, unique      |
 | password        | varchar       | not null       |
-| bio             | string        | not null      |
 | created_at      | timestamp     | not null       |
 | updated_at      | string        | not null      |
 
