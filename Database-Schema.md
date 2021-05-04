@@ -1,5 +1,3 @@
-https://dbdiagram.io/d/60907296b29a09603d1335e2
-
 # Users Table
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
@@ -24,25 +22,29 @@ https://dbdiagram.io/d/60907296b29a09603d1335e2
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key |
 | name            | varchar       | not null      |
+| songItself      | string       | not null, unique      |
+| userId          | integer       | foreign key, nullable       |
 | artistId        | integer       | foreign key, not null, unique       |
-| albumId         | integer         | foreign key, not null, unique      |
+| albumId         | integer         | foreign key, nullable |
 | length          | time       | not null       |
+| releaseDate     | time       | not null       |
 
         * artistId references Artists table
         * albumId references Albums table
- 
+        * userId references Users table
 
 # Albums Table
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key |
 | name            | varchar       | not null      |
-| artistId        | integer       | foreign key, not null, unique       |
-| albumName       | varchar         | not null  |
+| userId          | integer       | foreign key, nullable       |
+| artistId        | integer       | foreign key, nullable       |
 | releaseDate     | time       | not null       |
+| order           | integer       | nullable |
 
         * artistId references Artists table
-
+        * userId references Users table
 
 # Playlists Table
 | __Column Name__ | __Data Type__ | __Details__ |
@@ -50,6 +52,7 @@ https://dbdiagram.io/d/60907296b29a09603d1335e2
 | id              | integer       | not null, primary key |
 | name            | varchar       | not null      |
 | userId          | integer       | foreign key, not null       |
+| order           | integer       | nullable |
 
         * userId references Users table
 
@@ -59,6 +62,7 @@ https://dbdiagram.io/d/60907296b29a09603d1335e2
 | id              | integer       | not null, primary key |
 | playlistId      | integer       | foreign key, not null      |
 | songId          | integer       | foreign key, not null       |
+| order           | integer       | nullable |
 
         * playlistId references Playlists table
         * songId references Songs table
