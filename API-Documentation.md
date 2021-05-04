@@ -3,14 +3,21 @@ This web app uses the API routes listed below to update the page dynamically so 
 
 ## Playlists
     * GET        /api/playlists 
-    * PATCH      /api/playlists/:id
-    * DELETE GET /api/playlists/:id
+    * POST       /api/username/playlists/:id
+    * PATCH      /api/username/playlists/:id
+    * DELETE GET /api/username/playlists/:id
 
 ## Albums
     * GET /api/albums/:id
 
+## Albums added by user to their library
+    * GET /api/username/albums/:id
+
 ## Songs
     * GET /api/songs/:id
+
+## Songs added by user to their library
+    * GET /api/username/songs/:id
 
 ## Artists
     * GET /api/artists/:id
