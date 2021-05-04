@@ -2,8 +2,8 @@
 This web app uses the API routes listed below to update the page dynamically so the user can have a smooth, efficient, and fast interaction with the various features of the app.
 
 ## Playlists
-    * POST       /api/playlists 
-    * GET        /api/playlists/:id
+    * GET        /api/playlists 
+    * PATCH      /api/playlists/:id
     * DELETE GET /api/playlists/:id
 
 ## Albums
