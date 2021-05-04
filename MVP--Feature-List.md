@@ -30,6 +30,7 @@ Mandarin(working title) Music is an Apple Music clone where users can become mem
        single.
      * For each of these section the user should be able to click on a song or an album 
        to play the music either the single or the first song in the album respectfully.
+     * Possibly use AWS to upload songs and albums.
 
 # 4. Search
     * In the sidebar at the top there will be a search bar where users be able to 
