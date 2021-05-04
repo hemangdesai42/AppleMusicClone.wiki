@@ -8,14 +8,13 @@ Mandarin(working title) Music is an Apple Music clone where users can become mem
      * When a user logs in they are taken to browse page
      * When a user logs out they are directed to a login page
 
-# 2. Browse/Home Page
+# 2. Browse/Home Page/Library
      * Once a user logs in they are directed to a browse page that will show popular 
        songs, albums, artists, and playlists in one section of the page which will be 
        on the right side and take up most of the page.
-     * To the right of the browse page a user will have access to a sidebar that will 
-       have a search bar, their library broken down to recently added, artists, albums, 
-       and songs, and following the library will be a list of playlists in alphabetical 
-       order. 
+     * To the left of the browse page a user will have access to a sidebar that will 
+       have a search bar, their library which hold all of the users added music, and 
+       following the library will be a list of playlists in alphabetical order. 
      * At the top most of the page there will be a music player that persists onto 
        every page
 
@@ -28,9 +27,8 @@ Mandarin(working title) Music is an Apple Music clone where users can become mem
      * When a logged in user clicks on a song they will be directed to either the album 
        the song is located in with the song highlighted or to the single if its a 
        single.
-     * For each of these section the user should be able to click on a song or an album 
+     * For each of these sections the user should be able to click on a song or an album 
        to play the music either the single or the first song in the album respectfully.
-     * Possibly use AWS to upload songs and albums.
 
 # 4. Search
     * In the sidebar at the top there will be a search bar where users be able to 
@@ -42,3 +40,4 @@ Mandarin(working title) Music is an Apple Music clone where users can become mem
       skip will be bonus features implemented after the initial 7 day coding session.)
 
 # 6. Playlists
+    * Users will be able to create, edit, and delete playlists. 
