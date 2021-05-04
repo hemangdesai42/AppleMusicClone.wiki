@@ -18,7 +18,7 @@
 * This route will enable demo user privileges
 
    * ```GET /demouser```
-`
+
 ***
 
 ## ```/home/username```
