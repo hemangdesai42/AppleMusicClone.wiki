@@ -39,3 +39,5 @@ Mandarin(working title) Music is an Apple Music clone where users can become mem
     * A user will be able to play a song which will then populate the music player at 
       the top of the screen with buttons to play, pause, go back, or skip. (Go back and 
       skip will be bonus features implemented after the initial 7 day coding session.)
+
+# 6. Playlists
