@@ -13,8 +13,8 @@
    * ```POST /signup```
 ***
 
-## ```/home```
-* This page would display the home feed.
+## ```/username```
+* This page would display the user's home page where th
 
    * ```GET /home```
 ***
