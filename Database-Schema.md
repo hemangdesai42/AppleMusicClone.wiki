@@ -7,7 +7,7 @@
 | email           | email         | not null, unique      |
 | password        | varchar       | not null       |
 | created_at      | timestamp     | not null       |
-| updated_at      | string        | not null      |
+
 
 
 # Artists Table
